@@ -1,0 +1,177 @@
+{
+  "kind": "build_request",
+  "title": "Create Free Fire-inspired gaming control panel interface",
+  "projectName": "FFXPANL Control Panel",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Implement a dark black and neon red color scheme with glowing blue highlights as the primary theme throughout the interface",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Dark black and neon red theme with glowing blue highlights"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary background is dark black",
+        "Accent colors use neon red",
+        "Interactive elements include glowing blue highlights",
+        "Color scheme is consistent across all UI components"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Design a modern futuristic UI with sharp edges, angular geometric shapes, and cyberpunk-style visual elements",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Modern futuristic UI design with sharp edges and cyberpunk style"
+        ]
+      },
+      "acceptanceCriteria": [
+        "UI components use sharp, angular edges instead of rounded corners",
+        "Layout incorporates geometric shapes and patterns",
+        "Visual style evokes cyberpunk aesthetics",
+        "Interface feels modern and futuristic"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Display a prominent glowing title 'FFXPANL' in the center of the interface using a bold metallic 3D font style with luminous effects",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add stylish glowing title text in center: \"FFXPANL\" in bold metallic 3D font"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Title text reads 'FFXPANL' exactly",
+        "Text is positioned at the center of the interface",
+        "Text appears in bold with metallic 3D styling",
+        "Text has glowing/luminous visual effects"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create five animated style buttons labeled 'AIMBOT', 'HEADSHOT BOOST', 'SENSITIVITY', 'FPS BOOST', and 'SETTINGS' as decorative dashboard elements with hover animations and glowing effects",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Include animated style buttons like: AIMBOT, HEADSHOT BOOST, SENSITIVITY, FPS BOOST, SETTINGS (just as design elements, not real hacks)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Five buttons are displayed with exact labels: AIMBOT, HEADSHOT BOOST, SENSITIVITY, FPS BOOST, SETTINGS",
+        "Buttons have animated effects on hover or idle state",
+        "Buttons feature glowing visual effects consistent with the theme",
+        "Buttons are styled as decorative dashboard elements"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Integrate dynamic visual effects including fire flames, lightning bolts, smoke particles, sparks, and a battle-themed background to create an immersive gaming atmosphere",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add fire flames, lightning effects, smoke, sparks and battle background"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Fire flame effects are visible in the interface",
+        "Lightning bolt effects are integrated",
+        "Smoke particle effects are present",
+        "Spark effects are included",
+        "Background features battle-themed imagery or elements",
+        "All effects contribute to an immersive gaming atmosphere"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Render the interface with high detail and realistic lighting effects optimized for ultra HD/4K resolution display quality",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "High detail, ultra HD, realistic lighting, gaming dashboard look, 4K resolution"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Interface renders with high visual fidelity",
+        "Lighting effects appear realistic and dramatic",
+        "Interface looks sharp and detailed on high-resolution displays",
+        "Overall aesthetic matches a professional gaming dashboard"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Apply a creative, cohesive visual theme with dark black and neon red as primary colors, cyberpunk-inspired typography with metallic and glowing effects, and a high-tech gaming aesthetic with sharp angular layouts and dramatic lighting throughout the interface",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visual theme is consistent across all interface elements",
+        "Typography uses cyberpunk-inspired fonts with metallic and glowing treatments",
+        "Layout employs sharp, angular geometric patterns",
+        "Color palette is dominated by dark black and neon red",
+        "Overall aesthetic conveys a high-tech gaming control panel feel"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Render the generated battle background, fire flames, lightning effects, smoke particles, and sparks as static assets in frontend/public/assets/generated and display them in the interface",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images are stored in frontend/public/assets/generated directory",
+        "Background image is properly displayed behind the interface",
+        "Visual effects (fire, lightning, smoke, sparks) are integrated into the layout",
+        "Images load correctly and contribute to the overall gaming aesthetic"
+      ]
+    }
+  ],
+  "constraints": [
+    "All interactive buttons are decorative design elements only and must not implement actual game modification functionality",
+    "Visual effects must be optimized for web performance despite high-detail appearance"
+  ],
+  "nonGoals": [
+    "Implementing actual game hacking or cheating functionality",
+    "Creating backend logic for game modifications",
+    "Connecting to Free Fire game servers or APIs",
+    "Implementing real-time game data integration"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Battle-themed background with intense warfare atmosphere, explosions, and combat scenery in dark tones with red and blue accents (battle-background.dim_1920x1080.png)",
+      "Animated fire flames effect with bright orange and red colors on transparent background (fire-flames.dim_512x512.png)",
+      "Electric lightning bolt effects with glowing blue energy on transparent background (lightning-effects.dim_512x512.png)",
+      "Smoke particle effects with wispy dark gray smoke on transparent background (smoke-particles.dim_512x512.png)",
+      "Bright sparks and particle burst effects with orange and yellow colors on transparent background (sparks-effects.dim_512x512.png)"
+    ],
+    "edits": []
+  }
+}

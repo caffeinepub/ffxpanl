@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Gaming control panel interface inspired by Free Fire with dark/neon theme and cyberpunk styling",
+  "architectural_notes": [
+    "Gaming dashboard interface design with cyberpunk aesthetics",
+    "High detail 4K resolution with realistic lighting effects"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Battle-themed background with intense warfare atmosphere, explosions, and combat scenery in dark tones with red and blue accents (battle-background.dim_1920x1080.png)\n- Animated fire flames effect with bright orange and red colors on transparent background (fire-flames.dim_512x512.png)\n- Electric lightning bolt effects with glowing blue energy on transparent background (lightning-effects.dim_512x512.png)\n- Smoke particle effects with wispy dark gray smoke on transparent background (smoke-particles.dim_512x512.png)\n- Bright sparks and particle burst effects with orange and yellow colors on transparent background (sparks-effects.dim_512x512.png)",
+  "existing_features": [
+    {
+      "id": "feature-implement-a-dark-black-and-neon-red-color-scheme-with-glowing-blue-highlights-as-the-primary-theme-throughout-the-interface",
+      "title": "Implement a dark black and neon red color scheme with glowing blue highlights as the primary theme throughout the interface",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-modern-futuristic-ui-with-sharp-edges-angular-geometric-shapes-and-cyberpunk-style-visual-elements",
+      "title": "Design a modern futuristic UI with sharp edges, angular geometric shapes, and cyberpunk-style visual elements",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-a-prominent-glowing-title-ffxpanl-in-the-center-of-the-interface-using-a-bold-metallic-3d-font-style-with-luminous-effects",
+      "title": "Display a prominent glowing title 'FFXPANL' in the center of the interface using a bold metallic 3D font style with luminous effects",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-five-animated-style-buttons-labeled-aimbot-headshot-boost-sensitivity-fps-boost-and-settings-as-decorative-dashboard-elements-with-hover-animations-and-glowing-effects",
+      "title": "Create five animated style buttons labeled 'AIMBOT', 'HEADSHOT BOOST', 'SENSITIVITY', 'FPS BOOST', and 'SETTINGS' as decorative dashboard elements with hover animations and glowing effects",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-integrate-dynamic-visual-effects-including-fire-flames-lightning-bolts-smoke-particles-sparks-and-a-battle-themed-background-to-create-an-immersive-gaming-atmosphere",
+      "title": "Integrate dynamic visual effects including fire flames, lightning bolts, smoke particles, sparks, and a battle-themed background to create an immersive gaming atmosphere",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-interface-with-high-detail-and-realistic-lighting-effects-optimized-for-ultra-hd-4k-resolution-display-quality",
+      "title": "Render the interface with high detail and realistic lighting effects optimized for ultra HD/4K resolution display quality",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-creative-cohesive-visual-theme-with-dark-black-and-neon-red-as-primary-colors-cyberpunk-inspired-typography-with-metallic-and-glowing-effects-and-a-high-tech-gaming-aesthetic-with-sharp-angular-layouts-and-dramatic-lighting-throughout-the-interface",
+      "title": "Apply a creative, cohesive visual theme with dark black and neon red as primary colors, cyberpunk-inspired typography with metallic and glowing effects, and a high-tech gaming aesthetic with sharp angular layouts and dramatic lighting throughout the interface",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-generated-battle-background-fire-flames-lightning-effects-smoke-particles-and-sparks-as-static-assets-in-frontend-public-assets-generated-and-display-them-in-the-interface",
+      "title": "Render the generated battle background, fire flames, lightning effects, smoke particles, and sparks as static assets in frontend/public/assets/generated and display them in the interface",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Dark black and neon red theme with glowing blue highlights",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Modern futuristic UI with sharp edges and cyberpunk style",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Stylish glowing title 'FFXPANL' in bold metallic 3D font at center",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Animated style buttons: AIMBOT, HEADSHOT BOOST, SENSITIVITY, FPS BOOST, SETTINGS",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Visual effects: fire flames, lightning, smoke, sparks and battle background",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "FFXPANL",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

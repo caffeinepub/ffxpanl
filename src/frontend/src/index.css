@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0;
+        --background: 0.05 0 0;
+        --foreground: 0.95 0 0;
+        --card: 0.08 0 0;
+        --card-foreground: 0.95 0 0;
+        --popover: 0.08 0 0;
+        --popover-foreground: 0.95 0 0;
+        --primary: 0.55 0.35 12;
+        --primary-foreground: 0.98 0 0;
+        --secondary: 0.15 0 0;
+        --secondary-foreground: 0.95 0 0;
+        --muted: 0.15 0 0;
+        --muted-foreground: 0.55 0 0;
+        --accent: 0.15 0 0;
+        --accent-foreground: 0.95 0 0;
+        --destructive: 0.55 0.35 12;
+        --destructive-foreground: 0.98 0 0;
+        --border: 0.55 0.35 12;
+        --input: 0.15 0 0;
+        --ring: 0.55 0.35 12;
+        
+        /* Custom cyberpunk colors */
+        --dark-black: 0.02 0 0;
+        --neon-red: 0.55 0.35 12;
+        --glow-blue: 0.65 0.25 230;
+    }
+
+    .dark {
+        --background: 0.05 0 0;
+        --foreground: 0.95 0 0;
+        --card: 0.08 0 0;
+        --card-foreground: 0.95 0 0;
+        --popover: 0.08 0 0;
+        --popover-foreground: 0.95 0 0;
+        --primary: 0.55 0.35 12;
+        --primary-foreground: 0.98 0 0;
+        --secondary: 0.15 0 0;
+        --secondary-foreground: 0.95 0 0;
+        --muted: 0.15 0 0;
+        --muted-foreground: 0.55 0 0;
+        --accent: 0.15 0 0;
+        --accent-foreground: 0.95 0 0;
+        --destructive: 0.55 0.35 12;
+        --destructive-foreground: 0.98 0 0;
+        --border: 0.55 0.35 12;
+        --input: 0.15 0 0;
+        --ring: 0.55 0.35 12;
+    }
+
+    * {
+        @apply border-border;
+        box-sizing: border-box;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Rajdhani', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Orbitron', sans-serif;
+    }
+}
+
+@layer utilities {
+    /* Cyberpunk color utilities */
+    .bg-dark-black {
+        background-color: oklch(var(--dark-black));
+    }
+    
+    .text-neon-red {
+        color: oklch(var(--neon-red));
+    }
+    
+    .border-neon-red {
+        border-color: oklch(var(--neon-red));
+    }
+    
+    .text-glow-blue {
+        color: oklch(var(--glow-blue));
+    }
+    
+    .border-glow-blue {
+        border-color: oklch(var(--glow-blue));
+    }
+    
+    .bg-glow-blue {
+        background-color: oklch(var(--glow-blue));
+    }
+    
+    /* Glow effects */
+    .glow-red {
+        box-shadow: 0 0 10px oklch(var(--neon-red) / 0.5),
+                    0 0 20px oklch(var(--neon-red) / 0.3);
+    }
+    
+    .glow-red-strong {
+        box-shadow: 0 0 15px oklch(var(--neon-red) / 0.8),
+                    0 0 30px oklch(var(--neon-red) / 0.5),
+                    0 0 45px oklch(var(--neon-red) / 0.3);
+    }
+    
+    .glow-blue {
+        box-shadow: 0 0 10px oklch(var(--glow-blue) / 0.5),
+                    0 0 20px oklch(var(--glow-blue) / 0.3);
+    }
+    
+    .glow-blue-strong {
+        box-shadow: 0 0 15px oklch(var(--glow-blue) / 0.8),
+                    0 0 30px oklch(var(--glow-blue) / 0.5),
+                    0 0 45px oklch(var(--glow-blue) / 0.3);
+    }
+    
+    .glow-text {
+        text-shadow: 0 0 10px oklch(var(--neon-red) / 0.8),
+                     0 0 20px oklch(var(--neon-red) / 0.5);
+    }
+    
+    .drop-shadow-glow {
+        filter: drop-shadow(0 0 8px oklch(var(--neon-red) / 0.6));
+    }
+    
+    /* 3D metallic title effect */
+    .title-3d {
+        font-family: 'Orbitron', sans-serif;
+        background: linear-gradient(
+            180deg,
+            oklch(0.85 0.15 12) 0%,
+            oklch(0.65 0.25 12) 30%,
+            oklch(0.45 0.30 12) 50%,
+            oklch(0.65 0.25 12) 70%,
+            oklch(0.85 0.15 12) 100%
+        );
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 
+            2px 2px 0px oklch(0.15 0 0),
+            4px 4px 0px oklch(0.12 0 0),
+            6px 6px 0px oklch(0.09 0 0),
+            8px 8px 0px oklch(0.06 0 0),
+            0 0 30px oklch(var(--neon-red) / 0.8),
+            0 0 60px oklch(var(--neon-red) / 0.5),
+            0 0 90px oklch(var(--glow-blue) / 0.3);
+        transform: translateZ(0);
+        will-change: transform;
+    }
+    
+    /* Clip corners for angular design */
+    .clip-corners {
+        clip-path: polygon(
+            8px 0, 
+            100% 0, 
+            100% calc(100% - 8px), 
+            calc(100% - 8px) 100%, 
+            0 100%, 
+            0 8px
+        );
+    }
+    
+    /* Scan lines effect */
+    .scan-lines {
+        background: repeating-linear-gradient(
+            0deg,
+            oklch(var(--glow-blue) / 0.03) 0px,
+            transparent 1px,
+            transparent 2px,
+            oklch(var(--glow-blue) / 0.03) 3px
+        );
+    }
+}
+
+@layer components {
+    /* Animations */
+    @keyframes pulse-glow {
+        0%, 100% {
+            opacity: 1;
+            box-shadow: 0 0 15px oklch(var(--neon-red) / 0.8),
+                        0 0 30px oklch(var(--neon-red) / 0.5);
+        }
+        50% {
+            opacity: 0.7;
+            box-shadow: 0 0 25px oklch(var(--neon-red) / 1),
+                        0 0 50px oklch(var(--neon-red) / 0.7);
+        }
+    }
+    
+    @keyframes ping-slow {
+        0% {
+            transform: scale(1);
+            opacity: 0.8;
+        }
+        100% {
+            transform: scale(1.1);
+            opacity: 0;
+        }
+    }
+    
+    @keyframes fade-in {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    @keyframes flicker {
+        0%, 100% { opacity: 0.6; }
+        10% { opacity: 0.5; }
+        20% { opacity: 0.7; }
+        30% { opacity: 0.55; }
+        40% { opacity: 0.65; }
+        50% { opacity: 0.6; }
+        60% { opacity: 0.7; }
+        70% { opacity: 0.5; }
+        80% { opacity: 0.65; }
+        90% { opacity: 0.55; }
+    }
+    
+    @keyframes lightning {
+        0%, 90%, 100% { opacity: 0; }
+        91%, 93% { opacity: 0.7; }
+        92% { opacity: 0.3; }
+        94%, 96% { opacity: 0.8; }
+        95% { opacity: 0.4; }
+    }
+    
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0) translateX(0);
+        }
+        25% {
+            transform: translateY(-20px) translateX(10px);
+        }
+        50% {
+            transform: translateY(-10px) translateX(-10px);
+        }
+        75% {
+            transform: translateY(-30px) translateX(5px);
+        }
+    }
+    
+    @keyframes sparkle {
+        0%, 100% {
+            opacity: 0.8;
+            transform: scale(1) rotate(0deg);
+        }
+        25% {
+            opacity: 0.5;
+            transform: scale(1.1) rotate(90deg);
+        }
+        50% {
+            opacity: 0.9;
+            transform: scale(0.9) rotate(180deg);
+        }
+        75% {
+            opacity: 0.6;
+            transform: scale(1.05) rotate(270deg);
+        }
+    }
+    
+    .animate-pulse-glow {
+        animation: pulse-glow 2s ease-in-out infinite;
+    }
+    
+    .animate-ping-slow {
+        animation: ping-slow 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+    
+    .animate-fade-in {
+        animation: fade-in 0.6s ease-out forwards;
+    }
+    
+    .animate-flicker {
+        animation: flicker 3s ease-in-out infinite;
+    }
+    
+    .animate-lightning {
+        animation: lightning 4s ease-in-out infinite;
+    }
+    
+    .animate-float {
+        animation: float 8s ease-in-out infinite;
+    }
+    
+    .animate-sparkle {
+        animation: sparkle 3s ease-in-out infinite;
+    }
+}

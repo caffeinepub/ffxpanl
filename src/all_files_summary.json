@@ -1,0 +1,20 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no methods or state, serving as a minimal backend placeholder.",
+  "feature_evidence.json": "Feature evidence report documenting implementation of cyberpunk gaming UI with dark/neon color scheme, futuristic design, glowing title, animated buttons, and dynamic visual effects across frontend files.",
+  "frontend-file-summaries.txt": "JSON object containing one-line summaries of all frontend source files describing their roles in the gaming control panel application.",
+  "frontend/index.css": "Tailwind CSS configuration with base layer defining CSS custom properties for light and dark themes using oklch color space values.",
+  "frontend/index.html": "HTML entry point with root div and module script reference to main.tsx for the FFXPANL application.",
+  "frontend/src/App.tsx": "Root application component rendering battle background image, visual effects overlay, and dashboard layout with title and control buttons.",
+  "frontend/src/components/DashboardButton.tsx": "Reusable button component with cyberpunk styling including angular clip-path, neon borders, hover animations, glowing effects, and corner accents.",
+  "frontend/src/components/DashboardControls.tsx": "Grid layout component rendering five gaming control buttons (AIMBOT, HEADSHOT BOOST, SENSITIVITY, FPS BOOST, SETTINGS) with staggered fade-in animations.",
+  "frontend/src/components/DashboardLayout.tsx": "Main layout wrapper providing cyberpunk-styled container with corner brackets, scan lines, diagonal accents, content padding, and footer with attribution link.",
+  "frontend/src/components/FFXPANLTitle.tsx": "Title component displaying 'FFXPANL' text with 3D metallic styling, large responsive font sizes, and animated glowing underline.",
+  "frontend/src/components/VisualEffects.tsx": "Overlay component positioning and animating fire flames, lightning bolts, smoke particles, and sparks using generated PNG assets with blend modes and custom animations.",
+  "frontend/src/hooks/useActor.ts": "React hook managing backend actor creation with Internet Identity authentication, query caching, and automatic invalidation on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing login state, identity storage, and AuthClient lifecycle.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as the backend has no methods and all functionality is frontend-only.",
+  "frontend/src/index.css": "Global CSS file defining Tailwind configuration, cyberpunk color scheme (dark black, neon red, glow blue), custom utility classes for glow effects, and typography using Orbitron and Rajdhani fonts.",
+  "frontend/src/main.tsx": "Application entry point that sets up React root with QueryClient for data fetching and InternetIdentityProvider for authentication.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme with custom OKLCH colors, zero border radius for sharp edges, and accordion animations for cyberpunk gaming UI.",
+  "project_state.json": "Project metadata defining a Free Fire-inspired gaming control panel with cyberpunk aesthetics, listing seven implemented features including dark/neon theme, 3D title, animated buttons, and dynamic visual effects."
+}

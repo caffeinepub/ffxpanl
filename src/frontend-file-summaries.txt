@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the gaming control panel with battle background, visual effects overlay, and dashboard layout containing the title and control buttons.",
+  "frontend/src/components/DashboardLayout.tsx": "Layout wrapper component that provides the cyberpunk-styled container with corner brackets, scan lines, diagonal accents, and footer with attribution link.",
+  "frontend/src/components/FFXPANLTitle.tsx": "Title component displaying \"FFXPANL\" with metallic 3D styling, multiple text shadows for depth, gradient fill, and glowing effects with animated underline.",
+  "frontend/src/components/DashboardButton.tsx": "Reusable button component with angular clip-path design, neon red borders, glowing effects, hover animations, and corner accents for cyberpunk aesthetic.",
+  "frontend/src/components/DashboardControls.tsx": "Grid container component that renders five gaming control buttons (AIMBOT, HEADSHOT BOOST, SENSITIVITY, FPS BOOST, SETTINGS) with staggered fade-in animations.",
+  "frontend/src/components/VisualEffects.tsx": "Visual effects overlay component that positions and animates fire flames, lightning bolts, smoke particles, and sparks using the generated assets with blend modes and custom animations.",
+  "frontend/src/index.css": "Global styles with cyberpunk color system (dark black, neon red, glow blue), Orbitron/Rajdhani fonts, metallic 3D title effects, glow utilities, angular clip-path shapes, and custom animations for flicker, lightning, float, and sparkle effects.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with cyberpunk color tokens, zero border-radius for sharp edges, custom font families (Orbitron, Rajdhani), and utilities for the gaming control panel theme.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file for React Query hooks as the backend has no methods to call for this purely frontend-based interface."
+}
